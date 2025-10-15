@@ -4,7 +4,7 @@
 [![Python Support](https://img.shields.io/pypi/pyversions/strands-deepgram.svg)](https://pypi.org/project/strands-deepgram/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-Deepgram speech processing tool for [Strands Agents SDK](https://github.com/strands-agents/strands). Enables powerful speech-to-text, text-to-speech, and audio intelligence capabilities for AI agents.
+Deepgram speech processing tool for [Strands Agents SDK](https://github.com/strands-agents/). Enables powerful speech-to-text, text-to-speech, and audio intelligence capabilities for AI agents.
 
 ## Features
 
@@ -130,7 +130,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **PyPI**: [pypi.org/project/strands-deepgram](https://pypi.org/project/strands-deepgram/)
 - **GitHub**: [github.com/eraykeskinmac/strands-deepgram](https://github.com/eraykeskinmac/strands-deepgram)
-- **Strands Agents SDK**: [github.com/strands-agents/strands](https://github.com/strands-agents/strands)
+- **Strands Agents SDK**: [github.com/strands-agents/strands](https://github.com/strands-agents/)
 - **Deepgram API**: [developers.deepgram.com](https://developers.deepgram.com/)
 
 ---
